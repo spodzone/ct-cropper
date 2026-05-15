@@ -1,0 +1,7 @@
+# CTCropper — Python 3.14 recommended (3.12+ supported).
+# Create env: conda create -n ct-cropper python=3.14 && conda activate ct-cropper
+# Install:    pip install -r requirements.txt
+
+numpy>=2.1
+PyQt6>=6.8
+Pillow>=11.0
